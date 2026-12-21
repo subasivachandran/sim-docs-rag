@@ -1,0 +1,21 @@
+question|source|expected
+What feed resistance does the patch tutorial use?|P01|50 ohm
+What is the relative permittivity of the example substrate?|P02|3.38
+How thick is the patch substrate?|P03|1.524 mm
+How many cells span the substrate thickness?|P04|4 cells
+Which boundaries surround the tutorial patch?|P05|MUR
+How do I calculate S11 from the reflected and incident voltage waves?|P06|uf_ref / uf_inc
+How do I convert S11 to decibels?|P07|20 log10(abs(S11))
+How many frequency points are sampled?|P08|401
+How is the input impedance computed?|P09|uf_tot / if_tot
+Which call creates the near to far field box?|P10|CreateNF2FFBox
+Which parameter limits the number of time steps?|A01|NrTS
+Which setting stops the solver on energy decay?|A02|EndCriteria
+Which value enables cylindrical coordinates?|A03|CoordSystem=1
+Which function sets the Gaussian pulse?|A04|SetGaussExcite
+Can I run setup without solving?|A05|setup_only=True
+What shape should my scattering matrix have?|N01|(nfreq, nport, nport)
+How do I export a network to Touchstone?|N02|Network.write_touchstone
+Which operator cascades two networks?|N03|**
+How do I file a German income tax return?|NONE|INSUFFICIENT
+What is the company's vacation allowance?|NONE|INSUFFICIENT

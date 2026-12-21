@@ -1,0 +1,23 @@
+id|topic|text
+P01|patch antenna feed resistance impedance|The patch example uses a 50 ohm lumped feed port.
+P02|patch substrate dielectric constant relative permittivity epsilon|The example sets relative permittivity to 3.38. This value belongs to the tutorial substrate.
+P03|patch substrate height thickness|The dielectric substrate is 1.524 mm thick in this example.
+P04|patch mesh subdivision through thickness cells|The tutorial divides the substrate thickness into 4 cells.
+P05|patch boundary conditions simulation box faces|The patch tutorial assigns MUR boundaries to all six faces.
+P06|calculate S11 voltage reflection coefficient ratio|The patch example computes S11 as uf_ref / uf_inc, the reflected voltage wave divided by the incident wave.
+P07|S11 decibels logarithmic conversion dB|Convert the complex reflection coefficient to dB with 20 log10(abs(S11)).
+P08|frequency sweep sampling points samples|The tutorial evaluates port data at 401 frequency points.
+P09|patch input impedance Zin voltage current|The input impedance is uf_tot / if_tot, the ratio of total voltage to total current.
+P10|far field transformation box near radiation pattern|CreateNF2FFBox prepares the near-field to far-field transformation.
+A01|solver maximum time steps timestep limit|NrTS caps the number of FDTD time steps.
+A02|solver energy decay stopping criterion|EndCriteria ends a run when the specified energy decay threshold is reached.
+A03|coordinates cylindrical Cartesian CoordSystem|Choose CoordSystem=1 for cylindrical coordinates and zero for Cartesian coordinates.
+A04|Gaussian excitation pulse center frequency|SetGaussExcite uses f0 as the center frequency in hertz and fc as the minus 20 dB bandwidth in hertz.
+A05|setup only without running simulation solver|Use setup_only=True in Run to prepare the simulation without solving.
+A06|PML absorbing boundary condition|PML_8 is an absorbing boundary option in SetBoundaryCond.
+A07|PEC boundary meaning|PEC means perfect electric conductor.
+A08|clean up prior output files|Run with cleanup=True removes recognised solver outputs from the run directory before a new solve.
+N01|network scattering matrix shape dimensions|The S matrix has shape (nfreq, nport, nport). The first axis indexes frequency.
+N02|export save Touchstone network file|Call Network.write_touchstone to save network parameters in Touchstone format.
+N03|network cascading operator|Use the ** operator to cascade two compatible two-port networks.
+N04|plot S parameters magnitude logarithmic decibels|Network.plot_s_db draws S-parameter magnitudes on a decibel scale.

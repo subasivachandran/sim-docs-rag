@@ -1,0 +1,5 @@
+{
+  "P": ["openEMS • Simple Patch Antenna, Python example", "https://docs.openems.de/en/latest/python/openEMS/Tutorials/Simple_Patch_Antenna.html"],
+  "A": ["openEMS • Python solver API", "https://docs.openems.de/en/latest/python/openEMS/openEMS.html"],
+  "N": ["scikit-rf • Networks", "https://scikit-rf.readthedocs.io/en/latest/tutorials/Networks.html"]
+}
